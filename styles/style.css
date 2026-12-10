@@ -1,1 +1,35 @@
-/* место для вашего кода */
+/* Глобальная стилизация страницы: композиция блоков и фоновые изображения. */
+
+.header {
+  padding: 90px 50px;
+}
+
+.cover {
+  min-height: 757px;
+  background: url("../images/cover.jpg") center / cover no-repeat;
+}
+
+.lots {
+  margin: 180px 24px 0;
+}
+
+.card_type_film {
+  background: url("../images/card-lot-01.jpg") center / cover no-repeat;
+}
+
+.card_type_book {
+  background: url("../images/card-lot-02.jpg") center / cover no-repeat;
+}
+
+.card_type_picture {
+  background: url("../images/card-lot-03.jpg") center / cover no-repeat;
+}
+
+.about {
+  margin: 120px 24px 0;
+}
+
+.footer {
+  margin-top: 180px;
+  padding: 50px;
+}
