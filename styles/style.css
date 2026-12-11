@@ -59,10 +59,6 @@
   background-color: rgba(0, 0, 0, 0.6);
 }
 
-.card {
-  position: relative;
-}
-
 .cover__title,
 .cover__description {
   position: relative;
@@ -148,4 +144,71 @@
 .footer {
   margin-top: 180px;
   padding: 50px;
+}
+
+.lots__heading {
+  margin: 0 0 27px 40px;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.lots__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+}
+
+.lots__card-list-item {
+  display: flex;
+  width: 334px;
+  min-height: 596px;
+}
+
+.card-link {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 50px 40px;
+  color: #fff;
+}
+
+.card__title,
+.card__text {
+  position: relative;
+  z-index: 1;
+}
+
+.card__title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+
+.card__text {
+  font-size: 22px;
+  line-height: 1.35;
+}
+
+.lots__look-more-link {
+  display: inline-block;
+  margin: 25px 0 0 40px;
+  font-size: 20px;
+  line-height: 1.2;
+  text-decoration: underline;
 }
