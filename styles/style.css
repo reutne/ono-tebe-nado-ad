@@ -1,8 +1,45 @@
-/* Глобальная стилизация страницы: композиция блоков и фоновые изображения. */
-
 .header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
   padding: 90px 50px;
 }
+
+.header__links-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: circle;
+}
+
+.header__links-list-item_no-bullit {
+  list-style: none;
+}
+
+.header__link_active {
+  text-decoration: none;
+}
+
+.header__logo {
+  display: block;
+}
+
+.header__logo-image {
+  width: 148px;
+}
+
+.address {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-style: normal;
+  line-height: 1.35;
+}
+
+.header__address {
+  max-width: 240px;
+  justify-self: end;
+ }
 
 .cover {
   min-height: 757px;
