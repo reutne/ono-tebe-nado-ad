@@ -9,6 +9,8 @@
   display: flex;
   align-items: center;
   gap: 32px;
+  font-size: 18px;
+  line-height: 1.2;
   list-style: circle;
 }
 
@@ -25,6 +27,7 @@
 }
 
 .header__logo-image {
+  display: block;
   width: 148px;
 }
 
@@ -32,6 +35,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  font-size: 18px;
   font-style: normal;
   line-height: 1.35;
 }
@@ -137,15 +141,6 @@
   background: url("../images/card-lot-03.jpg") center / cover no-repeat;
 }
 
-.about {
-  margin: 120px 24px 0;
-}
-
-.footer {
-  margin-top: 180px;
-  padding: 50px;
-}
-
 .lots__heading {
   margin: 0 0 27px 40px;
   font-size: 40px;
@@ -193,16 +188,16 @@
 }
 
 .card__title {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.2;
   text-transform: uppercase;
   text-decoration: underline;
 }
 
 .card__text {
-  font-size: 22px;
-  line-height: 1.35;
+  font-size: 20px;
+  line-height: 1.2;
 }
 
 .lots__look-more-link {
@@ -218,6 +213,7 @@
   grid-template-columns: 334px 1fr;
   column-gap: 25px;
   min-height: 595px;
+  margin: 120px 24px 0;
 }
 
 .about__column:first-child {
@@ -231,6 +227,7 @@
   justify-content: center;
   width: 240px;
   height: 240px;
+  margin-top: 35px;
   border-radius: 50%;
   background-color: #000;
 }
@@ -250,9 +247,9 @@
 .about__text {
   display: flex;
   flex-direction: column;
-  gap: 25px;
-  font-size: 14px;
-  line-height: 1.35;
+  gap: 24px;
+  font-size: 20px;
+  line-height: 1.2;
 }
 
 .footer {
@@ -260,6 +257,8 @@
   grid-template-columns: repeat(3, 1fr);
   align-items: center;
   min-height: 180px;
+  margin-top: 180px;
+  padding: 50px;
 }
 
 .footer__address {
@@ -275,6 +274,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  font-size: 18px;
+  line-height: 1.2;
   list-style: none;
 }
 
